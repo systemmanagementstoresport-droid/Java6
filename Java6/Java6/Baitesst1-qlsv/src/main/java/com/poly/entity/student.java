@@ -1,0 +1,17 @@
+package com.poly.entity;
+
+
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class student {
+String Massv;
+String HovaTen;
+Double Diem;
+String chuyennganh;
+}

@@ -1,0 +1,2 @@
+INDEX VERSION 1.4+D:\Java6 (2)\Java6\SOF306_Lap trinh Java 6\Source Codes\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+3205801625.index

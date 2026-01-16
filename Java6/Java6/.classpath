@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="demoRestFullAPI/src/main/java"/>
+	<classpathentry kind="src" path="demoRestFullAPI/src/test/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D1/.mvn/wrapper"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D1/src/main/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D1/src/test/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D2/.mvn/wrapper"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D2/src/main/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D2/src/test/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D22/.mvn/wrapper"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D22/src/main/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D22/src/test/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D3/.mvn/wrapper"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D3/src/main/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D3/src/test/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D4/.mvn/wrapper"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D4/src/main/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D4/src/test/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D5/.mvn/wrapper"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D5/src/main/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D5/src/test/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D61/.mvn/wrapper"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D61/src/main/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D61/src/test/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D62/.mvn/wrapper"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D62/src/main/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D62/src/test/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D63/.mvn/wrapper"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D63/src/main/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D63/src/test/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D64/.mvn/wrapper"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D64/src/main/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D64/src/test/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D65/.mvn/wrapper"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D65/src/main/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D65/src/test/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D66/.mvn/wrapper"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D66/src/main/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D66/src/test/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D67/.mvn/wrapper"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D67/src/main/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D67/src/test/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D71/.mvn/wrapper"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D71/src/main/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D71/src/test/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D72/.mvn/wrapper"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D72/src/main/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D72/src/test/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D73/.mvn/wrapper"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D73/src/main/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D73/src/test/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D74/.mvn/wrapper"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D74/src/main/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D74/src/test/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D741/.mvn/wrapper"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D741/src/main/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D741/src/test/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D742/.mvn/wrapper"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D742/src/main/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D742/src/test/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D8/.mvn/wrapper"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D8/src/main/java"/>
+	<classpathentry kind="src" path="SOF306_Lap trinh Java 6/Source Codes/J6D8/src/test/java"/>
+	<classpathentry kind="lib" path="demoRestFullAPI/.mvn/wrapper/maven-wrapper.jar"/>
+	<classpathentry kind="output" path="SOF306_Lap trinh Java 6/Source Codes/J6D1/target/classes"/>
+</classpath>
